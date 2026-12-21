@@ -1,0 +1,33 @@
+{
+ "n": 3218,
+ "name": "Weaving Technique Coach",
+ "function": "builds a timed step-by-step session plan for weaving practice, with rest blocks",
+ "palette": "#a78bfa",
+ "layout": "split",
+ "port": 32180,
+ "defaults": [
+  8.0,
+  22.5,
+  10.0,
+  3.0
+ ],
+ "result": [
+  250.0,
+  12.5,
+  180.0,
+  28.0
+ ],
+ "inputs": [
+  "Steps in the session",
+  "Minutes per step",
+  "Rest between steps (min)",
+  "Sessions planned"
+ ],
+ "outputs": [
+  "Minutes per session",
+  "Total practice hours",
+  "Focused work (min/session)",
+  "Rest share (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"22\" y=\"18\" width=\"76\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"7\"/><path d=\"M40 18 V102 M60 18 V102 M80 18 V102 M22 45 H98 M22 72 H98\" stroke=\"#a78bfa\" stroke-width=\"4\"/></svg>"
+}
